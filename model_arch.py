@@ -121,7 +121,6 @@ def load_model(config_path, checkpoint_path, device='cpu'):
         config = yaml.safe_load(f)
     
     # 2. Xác định kiến trúc (ResNet34 hay 100)
-    # Logic: Nếu config nói num_blocks lớn hoặc tên file có '100' -> ResNet100
     depth = 34 # Mặc định
     if 'resnet100' in str(config_path) or 'resnet100' in str(checkpoint_path):
         depth = 100
